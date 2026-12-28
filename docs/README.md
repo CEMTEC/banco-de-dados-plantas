@@ -86,6 +86,8 @@ As informações armazenadas na tabela "Medicoes" são:
 
 ## Modelo conceitual
 
+![Modelo Conceitual](./images/modelo-conceitual.jpeg)
+
 ## Modelo lógico
 
 ## Relacionamentos entre tabelas
